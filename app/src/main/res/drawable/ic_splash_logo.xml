@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Circular Academic Badge inside Android 12+ Splash Icon Mask -->
+    <path
+        android:fillColor="#312E81"
+        android:pathData="M54,54 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0" />
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M54,54 m-31,0 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0" />
+
+    <!-- Top Amber Bar -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M37,35 L71,35 A2,2 0 0,1 73,37 L73,39 L35,39 L35,37 A2,2 0 0,1 37,35 Z" />
+
+    <!-- Geometric "XII" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,44 L39.5,44 L44,50 L48.5,44 L53,44 L46.6,52.5 L53.3,61 L48.6,61 L44,54.8 L39.4,61 L34.7,61 L41.4,52.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,44 L62,44 L62,61 L57,61 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66.5,44 L71.5,44 L71.5,61 L66.5,61 Z" />
+
+    <!-- Open Book Base -->
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M34,67 C34,65 42,64 54,66.5 C66,64 74,65 74,67 L74,73 C65,70.8 59,71.5 54,74.5 C49,71.5 43,70.8 34,73 Z" />
+</vector>

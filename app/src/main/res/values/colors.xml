@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_indigo">#4F46E5</color>
+    <color name="brand_cobalt">#2563EB</color>
+    <color name="brand_amber">#F59E0B</color>
+
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_alt">#F1F5F9</color>
+    <color name="border_subtle">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+
+    <color name="offline_banner_bg">#1E293B</color>
+    <color name="offline_banner_text">#F8FAFC</color>
+
+    <color name="splash_background">#4F46E5</color>
+</resources>

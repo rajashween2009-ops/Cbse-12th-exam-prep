@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CBSE Board Prep Hub 2027</string>
+
+    <string name="loading_title">Loading Study Hub…</string>
+    <string name="loading_subtitle">Preparing your syllabus, flashcards, and progress</string>
+
+    <string name="offline_title">You are offline</string>
+    <string name="offline_message_uncached">Connect to the internet to load CBSE Board Prep Hub 2027 for the first time. Once loaded online, visited pages and your local study progress remain available offline.</string>
+    <string name="offline_message_error">We could not reach the study hub right now. Check your connection and try again — the app will also reconnect automatically when internet returns.</string>
+    <string name="offline_banner_cached">Offline mode • Showing cached study hub. Progress saves locally.</string>
+    <string name="action_retry">Retry Connection</string>
+    <string name="action_open_browser">Open in Browser</string>
+
+    <string name="back_press_again">Press back again to exit</string>
+    <string name="mock_exit_title">Timed Mock in Progress</string>
+    <string name="mock_exit_message">A timed mock exam is currently running. Leaving now may discard your active attempt. Exit the app anyway?</string>
+    <string name="action_stay">Keep Studying</string>
+    <string name="action_exit">Exit App</string>
+
+    <string name="download_saved">Saved backup to Downloads: %1$s</string>
+    <string name="download_failed">Could not save file: %1$s</string>
+    <string name="external_link_error">No app found to open this link.</string>
+    <string name="file_upload_error">Could not open file picker.</string>
+</resources>
